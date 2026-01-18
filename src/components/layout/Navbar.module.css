@@ -1,0 +1,22 @@
+
+
+/* Navbar.module.css */
+.navbarCustum {
+  background-color: var(--nav-mobile-background-color);
+  
+  
+}
+.navbarCustum a{
+    color: white
+}
+.navbarCustum a:hover{
+    color: var(--nav-hover-color);
+}
+
+
+
+
+
+
+
+

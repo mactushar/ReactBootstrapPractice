@@ -1,0 +1,77 @@
+.vhninty {
+  height: 95vh;
+}
+
+.bgColor {
+ 
+  background-color:var(--background-color)
+
+
+}
+.top {
+  top: 15%;
+}
+.color {
+  color: var(--accent-color);
+}
+.bg {
+  background-color: var(--accent-color);
+}
+.customBorder {
+  border: 1px solid var(--accent-color);
+  background-color: color-mix(in srgb, rgb(34, 211, 238) 15%, transparent);
+}
+
+.spacing {
+  line-height: 1.15;
+  letter-spacing: -0.5px;
+  font-size: 3.2rem;
+}
+.typo {
+  font-size: 1.15rem;
+  line-height: 1.7;
+}
+
+.btn {
+  background-color: var(--nav-mobile-background-color);
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 85%);
+}
+.blur {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(10px); /* Safari */
+}
+
+.buttons {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: var(--accent-color);
+  line-height: 1;
+}
+
+
+.flex {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.user{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit:cover;
+   
+    
+   
+}
+.groupUser{
+  position: relative;
+
+}
+
+.groupUser:not(:first-child){
+  margin-left: -1rem;
+
+}
