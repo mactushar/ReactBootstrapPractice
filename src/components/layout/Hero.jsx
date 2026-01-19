@@ -40,9 +40,9 @@ const Hero = () => {
         <video
           src={url}
           muted
-          autoPlay
+          autoPlay={false}
           playsInline
-          loop
+          loop={false}
           className={`w-100 h-100 object-fit-cover `}
         />
 
@@ -50,7 +50,7 @@ const Hero = () => {
           <div
             className={`row text-white mx-auto position-relative ${style.top} `}
           >
-            <div className="col-6 ">
+            <div className="col-lg-6 ">
               <Card
                 className={` d-inline-block p-2 px-4 rounded-5 ${style.blur} ${style.customBorder}`}
               >
@@ -94,7 +94,7 @@ const Hero = () => {
                 </Button>
               </div>
             </div>
-            <div className="col-6">
+            <div className="col-lg-6">
               <Card className={`d-inline-block rounded-3 ${style.btn}`}>
                 <Card.Header
                   className={`text-center fw-bolder text-uppercase py-2`}

@@ -1,0 +1,9 @@
+.bgColor{
+    background-color: #22d3ee;;
+}
+.text{
+    color: #0f172a;
+}
+.btg{
+   background-color:  linear-gradient(135deg, var(--accent-color), color-mix(in srgb, var(--accent-color), black 25%))
+}
