@@ -1,4 +1,5 @@
 import style from "./Navbar.module.css";
+import { NavLink} from "react-router-dom";
 
 import {
   FaGithub,
@@ -10,14 +11,10 @@ import {
 
 const Navbar = () => {
   const menu = [
-    { id: 0, title: "Home" },
-    { id: 1, title: "About" },
-    { id: 2, title: "Schedule" },
-    { id: 3, title: "Speakers" },
-    { id: 4, title: "Venue" },
-    { id: 5, title: "More Page" },
-    { id: 6, title: "Dropdown" },
-    { id: 7, title: "contact" },
+    { id: 0, title: "Home", Link: "/" },
+    { id: 1, title: "About", Link: "/about" },
+
+    { id: 2, title: "Speakers", Link: "/speakers" },
   ];
 
   const socialLinks = [
@@ -51,14 +48,21 @@ const Navbar = () => {
     <>
       <div className="row mt-3 mx-auto position-fixed top-0 start-0 w-100 z-3 ">
         <div className="col">
-          <nav className={`navbar navbar-expand-lg rounded-5 px-2 ${style.navbarCustum}`}>
+          <nav
+            className={`navbar navbar-expand-lg rounded-5 px-2 ${style.navbarCustum}`}
+          >
             <div className="container-fluid">
-              <a href="" className="navbar-brand fw-bold nav-link">Eventia</a>
+              <a href="" className="navbar-brand fw-bold nav-link">
+                Eventia
+              </a>
 
               <div className="ms-auto d-flex gap-2 p-2 order-lg-3">
                 {socialLinks.map((s) => {
-                  return <a href="" key={s.id}><s.Icon size={20}  /></a>
-                  
+                  return (
+                    <a href="" key={s.id}>
+                      <s.Icon size={20} />
+                    </a>
+                  );
                 })}
               </div>
 
@@ -71,13 +75,15 @@ const Navbar = () => {
                 <span className="navbar-toggler-icon"></span>
               </button>
 
-              <div className="collapse navbar-collapse justify-content-center" id="navbarContent">
+              <div
+                className="collapse navbar-collapse justify-content-center"
+                id="navbarContent"
+              >
                 <ul className="navbar-nav d-flex gap-3 ">
                   {menu.map((menu) => {
                     return (
                       <li key={menu.id} className="nav-item">
-                        <a className="nav-link" href="">{menu.title}</a>
-                        
+                        <NavLink to={menu.Link} className="nav-link">{menu.title}</NavLink>
                       </li>
                     );
                   })}
@@ -87,7 +93,6 @@ const Navbar = () => {
           </nav>
         </div>
       </div>
-     
     </>
   );
 };
